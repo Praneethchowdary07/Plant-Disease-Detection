@@ -1,3 +1,5 @@
+![Plant Disease Detection](assets/cover.svg)
+
 # Plant Disease Detection using Deep Learning
 
 AI-powered plant disease detection from leaf images. A **ResNet18** CNN (transfer learning, PyTorch) classifies
